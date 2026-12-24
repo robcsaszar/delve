@@ -33,6 +33,8 @@ Copy the `skills/` directory into your project's `.claude/skills/`.
 
 `delve` turns the agent into a research collaborator rather than an answer machine. It marks every claim with a confidence level (**[high]**, **[medium]**, **[low/uncertain]**, or **[outside my reliable knowledge]**), distinguishes direct knowledge from analogy, simplification, and speculation, and says so explicitly when it's uncertain instead of filling the gap with something that merely sounds right. It's meant for investigating a claim, exploring a technical concept, or working through multiple sources at once, not for quick factual lookups you just want answered directly (it disables model auto-invocation for that reason: invoke it deliberately).
 
+The rest of my skills and agents are listed at [nhg.design/skills](https://nhg.design/skills).
+
 ## License
 
 [MIT](LICENSE) © Rob Csaszar
